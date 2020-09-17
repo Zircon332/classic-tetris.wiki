@@ -51,5 +51,5 @@ Tetris is where pieces of different geometric forms, named "tetriminos" will des
 ## Assets
 1. Background
 2. Background music
-3. Tetris game pieces "tetriminos" ![Tetriminos 1](images/tetriminos_1.jpg)
+3. Tetris game pieces "tetriminos" ![Tetriminos 1](images/tetriminos_1.jpg) ![Tetriminos 2](images/tetriminos_2.jpg) ![Tetriminos 3](images/tetriminos_3.jpg)
 4. Sound effects for pressing certain key arrows, when the game ends, the pieces touched the bottom and when the player paused the game
