@@ -16,7 +16,10 @@ Welcome to the classic-tetris wiki!
 ![Gameplay](images/gameplay.png)  
 
 ## User Interface
-_For any of the screens you have noted, describe the details. Be particular about the in-game interaction the player does. Note visual changes and sounds that would be played._  
+
+In the *Main Menu* and *Level Select*, there will be blinking animations to indicate where the player's 'cursor' is currently at. There will also be 'ticking' sounds playing whenever the player navigates around the menus. The background music that will play will also change depending on the one that is currently selected by the player.  
+
+During the *Gameplay* screen, similar 'ticking' sounds will play whenever the player moves around the falling bricks. When the bricks hit the bottom, there will be a heavier 'thud' sound. When the player is able to complete a line, a special 'alien space-gun' sound will play to indicate that the player has scored points. When the player is able to complete a 'tetris', which is four lines with a single brick, the same 'alien space-gun' sound will play with extra effects and ringing to inform the player of the 'tetris' that they just made.  
 
 ## Gameplay
 Describe the mechanics or rules of the game. For example, what is the result of a player move, what is a legal move, and so on. Think about what events occur during game play, and what would be needed (such as rules, images or sounds).
