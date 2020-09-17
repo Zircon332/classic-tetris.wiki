@@ -1,14 +1,22 @@
 Welcome to the classic-tetris wiki!
 ## Game Screens And Flow
-_Show the basic screens of the game and how a player can get between each. (See the Notes at the end of this document.) For example, show the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc._  
+**Game Flow**  
 ![Game Flow](images/flow.png)  
+
+**Splash Screen**  
 ![Splash Screen](images/splash.png)  
+
+**Main Menu**  
 ![Main Menu](images/main_menu.png)  
+
+**Level Select**  
 ![Level Select](images/level_select.png)  
+
+**Gameplay**  
 ![Gameplay](images/gameplay.png)  
 
 ## User Interface
-_For any of the screens you have noted, describe the details. Be particular about the in-game interaction the player does. Note visual changes and sounds that would be played._
+_For any of the screens you have noted, describe the details. Be particular about the in-game interaction the player does. Note visual changes and sounds that would be played._  
 
 ## Gameplay
 Describe the mechanics or rules of the game. For example, what is the result of a player move, what is a legal move, and so on. Think about what events occur during game play, and what would be needed (such as rules, images or sounds).
