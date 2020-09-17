@@ -1,4 +1,25 @@
-Welcome to the classic-tetris wiki!
+# Classic Tetris
+
+## Meet the team!
+**Classic Tetris** is created by Zircon332 with the help of ZeeHatcher and ItsCherryy, which aims to recreate the original hit Tetris from 1984 by Russian software engineer Alexey Pajitnov.
+
+![Kah Heng](images/kah_heng.png)
+### Zircon332 (Wong Kah Heng)
+Creator of Classic Tetris, and several other video-game related projects. Programming and video-game enthusiast with procrastination issues.
+
+![Jonathan Seng](images/jonathan_seng.png)
+### ZeeHatcher (Jonathan Seng Yaw Tong)
+Contributor of Classic Tetris. Tech and video-game enthusiast accompanied with a passion for open-source. Workaholic.
+
+![Toh Kah Hie](images/toh_kah_hie.jpg)
+### ItsCherryy (Toh Kah Hie)
+Contributor of Classic Tetris. Video-game enthusiast. Cheerful and optimistic software engineer from Malaysia.
+
+## Game Overview
+During its launch, the game can be run on a wide range of consoles, arcade machines and computers. However, this project only focuses on a PC build of the game.
+
+The visual and audio style are in 8-bit retro, due to storage constraints at the time of release.
+
 ## Game Screens And Flow
 **Game Flow**  
 ![Game Flow](images/flow.png)  
